@@ -10,7 +10,7 @@
 
 Agorail Labs is an independent, open-source initiative exploring how commerce and payments systems can make proposed changes, authorization boundaries, execution outcomes, and downstream effects **explicit, verifiable, and interoperable**.
 
-We build experimental specifications, reference implementations, conformance tests, and reproducible evidence. Our emphasis is practical: a successful API response should not be mistaken for proof that the authorized business outcome occurred.
+We build open specifications, reference implementations, conformance tests, and reproducible evidence. Our emphasis is practical: a successful API response should not be mistaken for proof that the authorized business outcome occurred.
 
 ## Projects
 
@@ -18,8 +18,9 @@ We build experimental specifications, reference implementations, conformance tes
 | --- | --- | --- |
 | **[Subscription Change Quote (SCQ)](https://github.com/agorail-labs/subscription-change-quote)** | Quote → evaluate → commit → reconcile changes to existing subscriptions, including uncertainty about cost, timing, and final state. | Experimental v0.6.2 protocol; simulator-backed reference package **published on npm**: [`@agorail-labs/scq-reference@1.0.0-rc.2`](https://www.npmjs.com/package/@agorail-labs/scq-reference). Live-provider limitations disclosed in the repository. |
 | **[Mutation Safety Envelope (MSE)](https://github.com/agorail-labs/mutation-safety-envelope)** | A domain-blind safety contract for mutations to existing commercial state: bounded acceptance, admission against live state, per-unit outcomes, and effect finality. | Experimental v0.4 admission and dependency reference package **published on npm**: [`@agorail-labs/mse-reference@1.0.0-rc.2`](https://www.npmjs.com/package/@agorail-labs/mse-reference). The repository source is a later, unreleased development revision — see the repository's "Two artifacts" note. |
+| **[Invoice Registration Reference](https://github.com/agorail-labs/invoice-registration-reference)** | Verify that an invoice registration matches the invoice referenced in UCP checkout and order flows, assess whether it was active at payment, and verify the checkout business signature. | Public v0.1 reference implementation with a Python verifier and conformance suite. The demo uses simulated registration status and payment capture evidence. [Specification](https://agorail-labs.github.io/invoice-registration-reference/spec/invoice-registration-reference-v0.1.md) · [Schema](https://agorail-labs.github.io/invoice-registration-reference/schema/invoice_reference.json) · [Demo](https://agorail-labs.github.io/invoice-registration-reference/video/dist/irr-demo.mp4). |
 
-Both projects are **research and external-review candidates**, not production-certified systems or adopted industry standards. Read each repository's security considerations, test coverage, and evidence limitations before relying on its claims.
+SCQ and MSE are **research and external-review candidates**, not production-certified systems or adopted industry standards. Read each repository's security considerations, test coverage, and evidence limitations before relying on its claims.
 
 ## Watch the 92-second Agorail Demo
 
