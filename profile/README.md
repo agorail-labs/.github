@@ -4,13 +4,18 @@
 
 # Agorail Labs
 
-**Safety contracts for AI-driven commerce changes.**
+Agorail Labs publishes small, reproducible tests for agent commerce and payments. Each one asks a single question about what happened in a transaction and shows which records can answer it, and at whose word.
 
-**Building the rails for trustworthy commerce.**
+| Repository | The question it tests |
+| --- | --- |
+| execution-record | What an agent was told, what it saw and what it chose |
+| invoice-registration-reference | Whether a payment carries the reference of the invoice it pays, including a bank-sealed example |
+| conflict-disclosure-verifier | Whether a buyer was shown a platform's conflict-of-interest disclosure before confirming |
+| destination-binding-verifier | Does any record bind where an agent's payment goes? |
+| subscription-change-quote | Whether a change to an existing subscription is safe to make, and what it will cost |
+| mutation-safety-envelope | Whether a proposed set of changes, with its required dependencies, is admissible before dispatch |
 
-Agorail Labs is an independent, open-source initiative exploring how commerce and payments systems can make proposed changes, authorization boundaries, execution outcomes, and downstream effects **explicit, verifiable, and interoperable**.
-
-We build open specifications, reference implementations, conformance tests, and reproducible evidence. Our emphasis is practical: a successful API response should not be mistaken for proof that the authorized business outcome occurred.
+Everything here uses test data. Each repository states what it shows and what it does not. Maintained by Arjun Garg, in a personal capacity.
 
 ## Projects
 
