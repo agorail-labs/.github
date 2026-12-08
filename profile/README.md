@@ -14,6 +14,7 @@ Agorail Labs publishes small, reproducible tests for agent commerce and payments
 | destination-binding-verifier | Does any record bind where an agent's payment goes? |
 | subscription-change-quote | Whether a change to an existing subscription is safe to make, and what it will cost |
 | mutation-safety-envelope | Whether a proposed set of changes, with its required dependencies, is admissible before dispatch |
+| uk-standing-consent-evidence | Whether the records of a UK standing payment consent can show that a revocation came before a payment |
 
 Everything here uses test data. Each repository states what it shows and what it does not. Maintained by Arjun Garg, in a personal capacity.
 
